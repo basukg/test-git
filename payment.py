@@ -1,0 +1,1 @@
+print("payments will be done through upi")
